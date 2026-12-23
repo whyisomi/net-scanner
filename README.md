@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/whyisomi/net-scanner/actions/workflows/test.yml/badge.svg)](https://github.com/whyisomi/net-scanner/actions/workflows/test.yml)
 
-![Пример HTML-отчёта NetScanner](docs/report.png)
+![Пример HTML-отчёта NetScanner](docs/demo.gif)
 
 
 Лёгкий CLI-сканер на чистом Python (только стандартная библиотека, без `pip install`):
