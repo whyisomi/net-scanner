@@ -1,5 +1,10 @@
 # NetScanner — сканер безопасности сети
 
+[![Tests](https://github.com/whyisomi/net-scanner/actions/workflows/test.yml/badge.svg)](https://github.com/whyisomi/net-scanner/actions/workflows/test.yml)
+
+![Пример HTML-отчёта NetScanner](docs/report.png)
+
+
 Лёгкий CLI-сканер на чистом Python (только стандартная библиотека, без `pip install`):
 асинхронный скан портов, захват баннеров, проверка HTTP-заголовков безопасности,
 Cookie-флагов и TLS-сертификата. Результат — оценка 0–100, находки с рекомендациями
