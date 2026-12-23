@@ -1,0 +1,69 @@
+{
+  "target": "http://127.0.0.1:18080",
+  "host": "127.0.0.1",
+  "ip": "127.0.0.1",
+  "scheme": "http",
+  "started_at": "2026-12-23T13:14:26.308010+00:00",
+  "duration_sec": 0.0,
+  "open_ports": [
+    {
+      "port": 18080,
+      "service": "unknown",
+      "banner": "HTTP/1.0 200 OK"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "low",
+      "title": "HSTS отсутствует",
+      "detail": "Для HTTP-ответа HSTS не применим; включите его после HTTPS.",
+      "recommendation": "Переведите сайт на HTTPS и добавьте HSTS."
+    },
+    {
+      "severity": "medium",
+      "title": "CSP отсутствует",
+      "detail": "Заголовок 'content-security-policy' не найден в ответе.",
+      "recommendation": "Задайте Content-Security-Policy."
+    },
+    {
+      "severity": "low",
+      "title": "X-Frame-Options / CSP frame-ancestors отсутствует",
+      "detail": "Заголовок 'x-frame-options' не найден в ответе.",
+      "recommendation": "Защитите от clickjacking: X-Frame-Options: DENY/SAMEORIGIN."
+    },
+    {
+      "severity": "low",
+      "title": "X-Content-Type-Options отсутствует",
+      "detail": "Заголовок 'x-content-type-options' не найден в ответе.",
+      "recommendation": "Добавьте X-Content-Type-Options: nosniff."
+    },
+    {
+      "severity": "low",
+      "title": "Referrer-Policy отсутствует",
+      "detail": "Заголовок 'referrer-policy' не найден в ответе.",
+      "recommendation": "Ограничьте передачу Referer."
+    },
+    {
+      "severity": "low",
+      "title": "Раскрытие версии сервера (Server)",
+      "detail": "Server: SimpleHTTP/0.6 Python/3.14.10",
+      "recommendation": "Уберите/обезличьте заголовок Server."
+    }
+  ],
+  "web": {
+    "status": 200,
+    "reason": "OK",
+    "headers": {
+      "server": "SimpleHTTP/0.6 Python/3.14.10",
+      "date": "Wed, 23 Dec 2026 13:14:26 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "595"
+    },
+    "set_cookie": "",
+    "tls": false,
+    "port": 18080
+  },
+  "tls": {},
+  "score": 77,
+  "grade": "B"
+}

@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<title>Отчёт NetScanner — 127.0.0.1</title>
+<style>body{font-family:system-ui,sans-serif;background:#0f1419;color:#e6edf3;margin:2rem}
+h1{color:#58a6ff} table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid #30363d;padding:.5rem;text-align:left} .score{font-size:2rem}
+.sev-high{color:#f85149;font-weight:bold} .sev-medium{color:#d29922}
+.sev-low{color:#58a6ff} footer{opacity:.7;margin-top:2rem}</style></head><body>
+<h1>Отчёт NetScanner</h1>
+<p>Цель: <b>http://127.0.0.1:18080</b> (127.0.0.1) · 2026-12-23T13:14:26.308010+00:00 · 0.0 с</p>
+<p class="score">Оценка безопасности: 77/100 (B)</p>
+<h2>Открытые порты</h2><table><tr><th>Порт</th><th>Сервис</th><th>Баннер</th></tr><tr><td>18080</td><td>unknown</td><td>HTTP/1.0 200 OK</td></tr></table>
+<h2>Находки</h2><table><tr><th>Уровень</th><th>Проблема</th><th>Детали</th><th>Рекомендация</th></tr><tr><td class='sev-low'>LOW</td><td>HSTS отсутствует</td><td>Для HTTP-ответа HSTS не применим; включите его после HTTPS.</td><td>Переведите сайт на HTTPS и добавьте HSTS.</td></tr><tr><td class='sev-medium'>MEDIUM</td><td>CSP отсутствует</td><td>Заголовок &#x27;content-security-policy&#x27; не найден в ответе.</td><td>Задайте Content-Security-Policy.</td></tr><tr><td class='sev-low'>LOW</td><td>X-Frame-Options / CSP frame-ancestors отсутствует</td><td>Заголовок &#x27;x-frame-options&#x27; не найден в ответе.</td><td>Защитите от clickjacking: X-Frame-Options: DENY/SAMEORIGIN.</td></tr><tr><td class='sev-low'>LOW</td><td>X-Content-Type-Options отсутствует</td><td>Заголовок &#x27;x-content-type-options&#x27; не найден в ответе.</td><td>Добавьте X-Content-Type-Options: nosniff.</td></tr><tr><td class='sev-low'>LOW</td><td>Referrer-Policy отсутствует</td><td>Заголовок &#x27;referrer-policy&#x27; не найден в ответе.</td><td>Ограничьте передачу Referer.</td></tr><tr><td class='sev-low'>LOW</td><td>Раскрытие версии сервера (Server)</td><td>Server: SimpleHTTP/0.6 Python/3.14.10</td><td>Уберите/обезличьте заголовок Server.</td></tr></table>
+<footer>Сканируйте только разрешённые цели.</footer>
+</body></html>
